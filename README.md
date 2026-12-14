@@ -1,29 +1,28 @@
-# to Python Extension
+<h1 align="center"><img width="100%" src="docs-cn/art/header.svg" alt="ComfyUI to Python · 将画布工作流导出为可编辑的脚本"></h1>
+
+<p align="center"><a href="#install"><img src="docs-cn/art/setup.svg" alt="安装指南" width="144"></a></p>
 
 把 ComfyUI 画布上的工作流导出为 Python 脚本，便于在脚本中修改输入、遍历参数或接入批处理。从界面里的 Save As Script 进入导出流程。
 
-[打包说明](PACKAGING.md)　·　[许可协议](LICENSE)　·　[原版说明](#original)
-
 ## 使用示例
 
-```mermaid
-flowchart LR
-    A["在画布搭建工作流"] --> B["运行一次核对输出"] --> C["选择另存为脚本"] --> D["修改脚本批量运行"]
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style C fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style D fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![在画布搭建工作流 → 运行一次核对输出 → 选择另存为脚本 → 修改脚本批量运行](docs-cn/art/workflow.svg)
+
+<a name="install"></a>
 
 ## 安装与定位
 
 接口参考版本 **2.1.5**　·　**界面或启动扩展**　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
 
-在已配置对应 Registry 的 ComfyUI 环境中，使用以下命令安装指定版本。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+配置好对应的 Registry 后，执行以下命令。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
 
 ```bash
 comfy node install comfyui-to-python-extension-offline@2.1.5 --mode local --no-deps --exit-on-fail
 ```
+
+## 参考资料
+
+[打包说明](PACKAGING.md)　 / 　[许可协议](LICENSE)　 / 　[原版说明](#original)
 
 <a name="original"></a>
 
