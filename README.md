@@ -1,32 +1,62 @@
-<h1 align="center"><img width="100%" src="docs-cn/art/header.svg" alt="ComfyUI to Python · 将画布工作流导出为可编辑的脚本"></h1>
+# ComfyUI to Python
 
-<p align="center"><a href="#install"><img src="docs-cn/art/setup.svg" alt="安装指南" width="144"></a></p>
+简体中文 · [English](README.en.md)
 
-把 ComfyUI 画布上的工作流导出为 Python 脚本，便于在脚本中修改输入、遍历参数或接入批处理。从界面里的 Save As Script 进入导出流程。
+## 简介
 
-## 使用示例
+把 ComfyUI 画布上的工作流导出为 Python 脚本，便于在脚本中修改输入、遍历参数或接入批处理。
 
-![在画布搭建工作流 → 运行一次核对输出 → 选择另存为脚本 → 修改脚本批量运行](docs-cn/art/workflow.svg)
+**主要功能**
+
+- 从画布工具栏用 `Save As Script` 导出 Python 脚本
+- 导出的脚本可修改输入，重复运行同一工作流
+
+## 示例
+
+<details>
+<summary>导出脚本批量运行工作流</summary>
+
+![导出脚本批量运行工作流](docs-cn/art/workflow.svg)
+
+</details>
+
+<details>
+<summary>从文件菜单导出 Python 脚本</summary>
+
+![从文件菜单导出 Python 脚本](images/save_as_script.png)
+
+</details>
+
+<details>
+<summary>查看待转换的 SDXL 工作流</summary>
+
+![查看待转换的 SDXL 工作流](images/SDXL-UI-Example.PNG)
+
+</details>
+
+## 使用方法
+
+先在画布上跑通工作流，再从界面选择 Save As Script 导出脚本。把文件路径或采样参数改成循环变量，即可批量处理一组素材。
 
 <a name="install"></a>
 
-## 安装与定位
+## 安装
 
-接口参考版本 **2.1.5**　·　**界面或启动扩展**　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
-
-配置好对应的 Registry 后，执行以下命令。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+先安装 [ComfyUI](https://github.com/Comfy-Org/ComfyUI) 和 `comfy-cli`，将 CLI 指向提供此版本的 Registry。
 
 ```bash
 comfy node install comfyui-to-python-extension-offline@2.1.5 --mode local --no-deps --exit-on-fail
 ```
 
-## 参考资料
+`--no-deps` 会跳过依赖安装，运行时使用镜像和包中已有的依赖。重启 ComfyUI 后加载扩展。
 
-[打包说明](PACKAGING.md)　 / 　[许可协议](LICENSE)　 / 　[原版说明](#original)
+参考环境为 Linux x86_64、Python 3.12 和 ComfyUI 0.48.1。
+
+---
+
+[打包说明](PACKAGING.md) · [许可协议](LICENSE)
 
 <a name="original"></a>
-
-## 原版说明
 
 <details>
 <summary>展开查看原有文档、来源与版本说明</summary>
